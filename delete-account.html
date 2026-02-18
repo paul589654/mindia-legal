@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindIA - Supprimer votre compte / Delete your account</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #1a1a2e;
+      color: #e0e0e0;
+      line-height: 1.7;
+      padding: 24px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 32px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #2a2a4a;
+    }
+    .back { color: #7777aa; text-decoration: none; font-size: 14px; }
+    .back:hover { color: #9999cc; }
+    .lang-toggle {
+      display: flex;
+      gap: 4px;
+      background: #16213e;
+      border-radius: 8px;
+      padding: 3px;
+    }
+    .lang-btn {
+      padding: 6px 14px;
+      border: none;
+      background: transparent;
+      color: #8888aa;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+    .lang-btn.active {
+      background: #2a2a4a;
+      color: #ffffff;
+    }
+    h1 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+    .updated {
+      font-size: 12px;
+      color: #666688;
+      margin-bottom: 32px;
+    }
+    h2 {
+      font-size: 17px;
+      font-weight: 600;
+      color: #ffffff;
+      margin-top: 28px;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #2a2a4a;
+    }
+    p, li { font-size: 14px; color: #c0c0d0; }
+    p { margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; }
+    strong { color: #e0e0e0; }
+    .highlight {
+      background: #16213e;
+      border: 1px solid #2a2a4a;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 12px 0;
+    }
+    .highlight p { margin-bottom: 0; }
+    .steps {
+      background: #16213e;
+      border: 1px solid #2a2a4a;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 12px 0;
+    }
+    .steps ol { padding-left: 20px; margin: 0; }
+    .steps li { margin-bottom: 4px; }
+    .warning {
+      background: rgba(255, 82, 82, 0.08);
+      border: 1px solid rgba(255, 82, 82, 0.25);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 16px 0;
+    }
+    .warning p { margin-bottom: 0; color: #ff8a80; }
+    .footer {
+      margin-top: 40px;
+      padding-top: 16px;
+      border-top: 1px solid #2a2a4a;
+      font-size: 12px;
+      color: #555577;
+      text-align: center;
+    }
+    .footer a { color: #7777aa; text-decoration: none; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="index.html" class="back">&larr; Retour / Back</a>
+      <div class="lang-toggle">
+        <button class="lang-btn active" onclick="setLang('fr')" id="btn-fr">FR</button>
+        <button class="lang-btn" onclick="setLang('en')" id="btn-en">EN</button>
+      </div>
+    </header>
+
+    <!-- ==================== FRENCH ==================== -->
+    <div id="content-fr">
+      <h1>Supprimer votre compte MindIA</h1>
+      <p class="updated">Derni&egrave;re mise &agrave; jour : F&eacute;vrier 2026</p>
+
+      <h2>Comment supprimer votre compte</h2>
+      <p>Vous pouvez supprimer votre compte et toutes vos donn&eacute;es directement depuis l'application MindIA :</p>
+      <div class="steps">
+        <ol>
+          <li>Ouvrez l'application MindIA</li>
+          <li>Allez dans <strong>Param&egrave;tres</strong> (onglet Compte)</li>
+          <li>Faites d&eacute;filer vers le bas</li>
+          <li>Appuyez sur <strong>Supprimer mon compte</strong></li>
+          <li>Confirmez en entrant votre mot de passe</li>
+        </ol>
+      </div>
+
+      <h2>Donn&eacute;es supprim&eacute;es</h2>
+      <p>Cette action est <strong>irr&eacute;versible</strong> et supprimera d&eacute;finitivement :</p>
+      <ul>
+        <li>Votre compte et vos identifiants de connexion</li>
+        <li>Toutes vos flashcards et cat&eacute;gories</li>
+        <li>Vos images upload&eacute;es</li>
+        <li>Vos statistiques et historique de r&eacute;visions</li>
+        <li>Vos th&egrave;mes d'apprentissage et questions du jour</li>
+      </ul>
+      <div class="warning">
+        <p><strong>Abonnement premium :</strong> pensez &agrave; annuler votre abonnement via le Google Play Store ou l'App Store <em>avant</em> de supprimer votre compte. La suppression du compte n'annule pas automatiquement les abonnements g&eacute;r&eacute;s par les stores.</p>
+      </div>
+
+      <h2>Vous n'avez plus acc&egrave;s &agrave; l'application ?</h2>
+      <p>Si vous ne pouvez plus vous connecter ou acc&eacute;der &agrave; l'application, contactez-nous pour demander la suppression manuelle de vos donn&eacute;es :</p>
+      <div class="highlight">
+        <p><strong>mind.ia.app@gmail.com</strong></p>
+      </div>
+      <p>Merci d'indiquer l'adresse email associ&eacute;e &agrave; votre compte. Nous traiterons votre demande dans un d&eacute;lai de 30 jours.</p>
+    </div>
+
+    <!-- ==================== ENGLISH ==================== -->
+    <div id="content-en" class="hidden">
+      <h1>Delete your MindIA account</h1>
+      <p class="updated">Last updated: February 2026</p>
+
+      <h2>How to delete your account</h2>
+      <p>You can delete your account and all your data directly from the MindIA app:</p>
+      <div class="steps">
+        <ol>
+          <li>Open the MindIA app</li>
+          <li>Go to <strong>Settings</strong> (Account tab)</li>
+          <li>Scroll down</li>
+          <li>Tap <strong>Delete my account</strong></li>
+          <li>Confirm by entering your password</li>
+        </ol>
+      </div>
+
+      <h2>Data deleted</h2>
+      <p>This action is <strong>irreversible</strong> and will permanently delete:</p>
+      <ul>
+        <li>Your account and login credentials</li>
+        <li>All your flashcards and categories</li>
+        <li>Your uploaded images</li>
+        <li>Your statistics and review history</li>
+        <li>Your learning themes and daily questions</li>
+      </ul>
+      <div class="warning">
+        <p><strong>Premium subscription:</strong> please cancel your subscription via the Google Play Store or App Store <em>before</em> deleting your account. Deleting your account does not automatically cancel store-managed subscriptions.</p>
+      </div>
+
+      <h2>Can't access the app?</h2>
+      <p>If you can no longer sign in or access the app, contact us to request manual deletion of your data:</p>
+      <div class="highlight">
+        <p><strong>mind.ia.app@gmail.com</strong></p>
+      </div>
+      <p>Please include the email address associated with your account. We will process your request within 30 days.</p>
+    </div>
+
+    <div class="footer">
+      <p>&copy; 2025-2026 MindIA &mdash; <a href="mailto:mind.ia.app@gmail.com">mind.ia.app@gmail.com</a></p>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-fr').classList.toggle('hidden', lang !== 'fr');
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
