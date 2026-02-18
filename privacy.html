@@ -79,19 +79,6 @@
       margin: 12px 0;
     }
     .highlight p { margin-bottom: 0; }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 12px 0;
-      font-size: 13px;
-    }
-    th, td {
-      padding: 10px 12px;
-      text-align: left;
-      border-bottom: 1px solid #2a2a4a;
-    }
-    th { color: #9999bb; font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; }
-    td { color: #c0c0d0; }
     .footer {
       margin-top: 40px;
       padding-top: 16px;
@@ -120,89 +107,60 @@
       <p class="updated">Derni&egrave;re mise &agrave; jour : F&eacute;vrier 2026</p>
 
       <h2>1. &Eacute;diteur</h2>
-      <p>MindIA est une application d'apprentissage par flashcards avec r&eacute;p&eacute;tition espac&eacute;e et suggestions IA. L'application est &eacute;dit&eacute;e par MindIA.</p>
-      <p>Contact : <strong>mind.ia.app@gmail.com</strong></p>
+      <p>MindIA est une application d'apprentissage par flashcards. Contact : <strong>mind.ia.app@gmail.com</strong></p>
 
       <h2>2. Donn&eacute;es collect&eacute;es</h2>
-      <table>
-        <thead>
-          <tr><th>Donn&eacute;e</th><th>Stockage</th><th>Lieu</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Email + mot de passe</td><td>Firebase Auth</td><td>Serveurs Google</td></tr>
-          <tr><td>UID utilisateur</td><td>Firebase Auth</td><td>Auto-g&eacute;n&eacute;r&eacute;</td></tr>
-          <tr><td>Flashcards (questions, r&eacute;ponses, cat&eacute;gorie, difficult&eacute;, tags)</td><td>Firestore + JSON local</td><td>Cloud + appareil</td></tr>
-          <tr><td>Images upload&eacute;es (photos des flashcards)</td><td>Firebase Storage</td><td>users/{uid}/flashcards/{cardId}/</td></tr>
-          <tr><td>Cat&eacute;gories (nom, couleur, parent)</td><td>Firestore + JSON local</td><td>Cloud + appareil</td></tr>
-          <tr><td>Statistiques profil (XP, niveau, streak, bestStreak)</td><td>Firestore + JSON local</td><td>Cloud + appareil</td></tr>
-          <tr><td>Historique de r&eacute;visions par jour (cartes r&eacute;vis&eacute;es, bonnes r&eacute;ponses)</td><td>Firestore + JSON local</td><td>Cloud + appareil</td></tr>
-          <tr><td>Pr&eacute;f&eacute;rence de langue (fr/en)</td><td>JSON local uniquement</td><td>Appareil</td></tr>
-          <tr><td>Param&egrave;tres notifications (heure, activ&eacute;/d&eacute;sactiv&eacute;)</td><td>JSON local uniquement</td><td>Appareil</td></tr>
-          <tr><td>Statut premium</td><td>RevenueCat SDK</td><td>Serveurs RevenueCat</td></tr>
-          <tr><td>Questions envoy&eacute;es &agrave; l'IA</td><td>Transit uniquement (non stock&eacute;es)</td><td>API Vercel &rarr; Groq</td></tr>
-        </tbody>
-      </table>
-
+      <ul>
+        <li><strong>Donn&eacute;es de compte :</strong> adresse email, mot de passe (chiffr&eacute;), identifiant utilisateur</li>
+        <li><strong>Contenu utilisateur :</strong> flashcards (questions, r&eacute;ponses, cat&eacute;gories, tags), images associ&eacute;es, cat&eacute;gories personnalis&eacute;es</li>
+        <li><strong>Donn&eacute;es d'apprentissage :</strong> statistiques de progression (XP, niveau, streak), historique de r&eacute;visions</li>
+        <li><strong>Pr&eacute;f&eacute;rences :</strong> langue, param&egrave;tres de notifications (stock&eacute;s localement uniquement)</li>
+        <li><strong>Abonnement :</strong> statut premium (g&eacute;r&eacute; par un service tiers)</li>
+        <li><strong>Requ&ecirc;tes IA :</strong> les questions envoy&eacute;es au service d'IA sont utilis&eacute;es en transit uniquement et ne sont pas stock&eacute;es</li>
+      </ul>
       <div class="highlight">
-        <p><strong>Non collect&eacute; :</strong> analytics, crash reporting, identifiant d'appareil (device ID), cookies, trackers tiers, donn&eacute;es de localisation.</p>
+        <p><strong>Non collect&eacute; :</strong> donn&eacute;es de localisation, identifiants publicitaires, analytics comportementaux, cookies, trackers tiers.</p>
       </div>
 
       <h2>3. Utilisation des donn&eacute;es</h2>
-      <p>Vos donn&eacute;es sont utilis&eacute;es exclusivement pour :</p>
-      <ul>
-        <li>Fournir le service d'apprentissage par flashcards</li>
-        <li>Synchroniser vos donn&eacute;es entre vos appareils</li>
-        <li>G&eacute;n&eacute;rer des suggestions de r&eacute;ponses via l'IA</li>
-        <li>Calculer vos statistiques de progression</li>
-        <li>G&eacute;rer votre abonnement premium</li>
-      </ul>
+      <p>Vos donn&eacute;es sont utilis&eacute;es exclusivement pour fournir le service d'apprentissage, synchroniser vos contenus entre vos appareils, g&eacute;n&eacute;rer des suggestions via l'intelligence artificielle, et g&eacute;rer votre abonnement.</p>
       <div class="highlight">
-        <p><strong>Nous ne vendons jamais vos donn&eacute;es &agrave; des tiers.</strong></p>
+        <p><strong>Nous ne vendons ni ne partageons vos donn&eacute;es personnelles &agrave; des fins commerciales.</strong></p>
       </div>
 
-      <h2>4. Stockage des donn&eacute;es</h2>
+      <h2>4. Stockage et s&eacute;curit&eacute;</h2>
       <ul>
-        <li><strong>Local :</strong> fichiers JSON bruts sur l'appareil (via path_provider). Ces fichiers ne sont pas chiffr&eacute;s.</li>
-        <li><strong>Cloud :</strong> serveurs Firebase de Google (Cloud Firestore, Firebase Storage).</li>
-        <li><strong>Synchronisation :</strong> les donn&eacute;es locales et cloud sont synchronis&eacute;es de mani&egrave;re bidirectionnelle.</li>
-        <li><strong>Mots de passe :</strong> g&eacute;r&eacute;s par Firebase Authentication, jamais stock&eacute;s en clair.</li>
+        <li>Vos donn&eacute;es sont stock&eacute;es localement sur votre appareil et synchronis&eacute;es sur des serveurs cloud s&eacute;curis&eacute;s.</li>
+        <li>Les mots de passe ne sont jamais stock&eacute;s en clair.</li>
+        <li>La synchronisation entre vos appareils est bidirectionnelle.</li>
       </ul>
 
-      <h2>5. M&eacute;thodes de connexion</h2>
+      <h2>5. Services tiers</h2>
+      <p>L'application fait appel &agrave; des services tiers pour l'authentification, le stockage cloud, la gestion des abonnements et la g&eacute;n&eacute;ration de suggestions IA. Ces services sont soumis &agrave; leurs propres politiques de confidentialit&eacute; :</p>
       <ul>
-        <li>Email / Mot de passe</li>
+        <li><strong>Google LLC</strong> &mdash; authentification et stockage cloud</li>
+        <li><strong>RevenueCat Inc.</strong> &mdash; gestion des abonnements</li>
+      </ul>
+
+      <h2>6. M&eacute;thodes de connexion</h2>
+      <ul>
+        <li>Email et mot de passe</li>
         <li>Google Sign-In</li>
       </ul>
 
-      <h2>6. Services tiers</h2>
-      <table>
-        <thead>
-          <tr><th>Service</th><th>Fournisseur</th><th>Usage</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Firebase Authentication</td><td>Google LLC</td><td>Authentification des comptes</td></tr>
-          <tr><td>Cloud Firestore</td><td>Google LLC</td><td>Base de donn&eacute;es cloud</td></tr>
-          <tr><td>Firebase Storage</td><td>Google LLC</td><td>Stockage des images</td></tr>
-          <tr><td>RevenueCat</td><td>RevenueCat Inc.</td><td>Gestion des abonnements premium</td></tr>
-          <tr><td>Vercel</td><td>Vercel Inc.</td><td>H&eacute;bergement de l'API interm&eacute;diaire</td></tr>
-          <tr><td>Groq (LLaMA)</td><td>Groq Inc.</td><td>G&eacute;n&eacute;ration de suggestions IA (questions en transit, non stock&eacute;es)</td></tr>
-        </tbody>
-      </table>
-
       <h2>7. Vos droits (RGPD)</h2>
-      <p>Conform&eacute;ment au R&egrave;glement G&eacute;n&eacute;ral sur la Protection des Donn&eacute;es (RGPD), vous disposez des droits suivants :</p>
+      <p>Vous disposez des droits suivants sur vos donn&eacute;es personnelles :</p>
       <ul>
-        <li><strong>Acc&egrave;s :</strong> vous pouvez consulter toutes vos donn&eacute;es directement dans l'application.</li>
-        <li><strong>Export :</strong> fonctionnalit&eacute; d'export JSON int&eacute;gr&eacute;e dans l'application (Param&egrave;tres &rarr; Import / Export).</li>
-        <li><strong>Modification :</strong> vous pouvez modifier vos flashcards et votre profil &agrave; tout moment.</li>
-        <li><strong>Suppression :</strong> vous pouvez supprimer votre compte et toutes vos donn&eacute;es depuis l'application.</li>
-        <li><strong>Portabilit&eacute; :</strong> via la fonctionnalit&eacute; d'export JSON.</li>
+        <li><strong>Acc&egrave;s :</strong> consultez vos donn&eacute;es directement dans l'application</li>
+        <li><strong>Export :</strong> exportez vos flashcards au format JSON depuis l'application</li>
+        <li><strong>Modification :</strong> modifiez vos flashcards et votre profil &agrave; tout moment</li>
+        <li><strong>Suppression :</strong> supprimez votre compte et toutes vos donn&eacute;es depuis les param&egrave;tres de l'application</li>
+        <li><strong>Portabilit&eacute; :</strong> via la fonction d'export int&eacute;gr&eacute;e</li>
       </ul>
-      <p>Pour exercer ces droits, contactez-nous &agrave; <strong>mind.ia.app@gmail.com</strong>.</p>
+      <p>Pour exercer vos droits : <strong>mind.ia.app@gmail.com</strong></p>
 
-      <h2>8. Contact</h2>
-      <p>Pour toute question concernant cette politique de confidentialit&eacute; ou vos donn&eacute;es personnelles :</p>
-      <p><strong>mind.ia.app@gmail.com</strong></p>
+      <h2>8. Modifications</h2>
+      <p>Cette politique peut &ecirc;tre mise &agrave; jour. En cas de changement substantiel, vous serez inform&eacute; via l'application.</p>
     </div>
 
     <!-- ==================== ENGLISH ==================== -->
@@ -211,89 +169,60 @@
       <p class="updated">Last updated: February 2026</p>
 
       <h2>1. Publisher</h2>
-      <p>MindIA is a flashcard learning app with spaced repetition and AI suggestions. The app is published by MindIA.</p>
-      <p>Contact: <strong>mind.ia.app@gmail.com</strong></p>
+      <p>MindIA is a flashcard learning app. Contact: <strong>mind.ia.app@gmail.com</strong></p>
 
       <h2>2. Data collected</h2>
-      <table>
-        <thead>
-          <tr><th>Data</th><th>Storage</th><th>Location</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Email + password</td><td>Firebase Auth</td><td>Google servers</td></tr>
-          <tr><td>User UID</td><td>Firebase Auth</td><td>Auto-generated</td></tr>
-          <tr><td>Flashcards (questions, answers, category, difficulty, tags)</td><td>Firestore + local JSON</td><td>Cloud + device</td></tr>
-          <tr><td>Uploaded images (flashcard photos)</td><td>Firebase Storage</td><td>users/{uid}/flashcards/{cardId}/</td></tr>
-          <tr><td>Categories (name, color, parent)</td><td>Firestore + local JSON</td><td>Cloud + device</td></tr>
-          <tr><td>Profile statistics (XP, level, streak, bestStreak)</td><td>Firestore + local JSON</td><td>Cloud + device</td></tr>
-          <tr><td>Daily review history (cards reviewed, correct answers)</td><td>Firestore + local JSON</td><td>Cloud + device</td></tr>
-          <tr><td>Language preference (fr/en)</td><td>Local JSON only</td><td>Device</td></tr>
-          <tr><td>Notification settings (time, enabled/disabled)</td><td>Local JSON only</td><td>Device</td></tr>
-          <tr><td>Premium status</td><td>RevenueCat SDK</td><td>RevenueCat servers</td></tr>
-          <tr><td>Questions sent to AI</td><td>Transit only (not stored)</td><td>Vercel API &rarr; Groq</td></tr>
-        </tbody>
-      </table>
-
+      <ul>
+        <li><strong>Account data:</strong> email address, password (encrypted), user ID</li>
+        <li><strong>User content:</strong> flashcards (questions, answers, categories, tags), associated images, custom categories</li>
+        <li><strong>Learning data:</strong> progress statistics (XP, level, streak), review history</li>
+        <li><strong>Preferences:</strong> language, notification settings (stored locally only)</li>
+        <li><strong>Subscription:</strong> premium status (managed by a third-party service)</li>
+        <li><strong>AI requests:</strong> questions sent to the AI service are used in transit only and are not stored</li>
+      </ul>
       <div class="highlight">
-        <p><strong>Not collected:</strong> analytics, crash reporting, device ID, cookies, third-party trackers, location data.</p>
+        <p><strong>Not collected:</strong> location data, advertising identifiers, behavioral analytics, cookies, third-party trackers.</p>
       </div>
 
       <h2>3. Data usage</h2>
-      <p>Your data is used exclusively to:</p>
-      <ul>
-        <li>Provide the flashcard learning service</li>
-        <li>Sync your data across your devices</li>
-        <li>Generate answer suggestions via AI</li>
-        <li>Calculate your progress statistics</li>
-        <li>Manage your premium subscription</li>
-      </ul>
+      <p>Your data is used exclusively to provide the learning service, sync your content across your devices, generate suggestions via artificial intelligence, and manage your subscription.</p>
       <div class="highlight">
-        <p><strong>We never sell your data to third parties.</strong></p>
+        <p><strong>We never sell or share your personal data for commercial purposes.</strong></p>
       </div>
 
-      <h2>4. Data storage</h2>
+      <h2>4. Storage and security</h2>
       <ul>
-        <li><strong>Local:</strong> plain JSON files on the device (via path_provider). These files are not encrypted.</li>
-        <li><strong>Cloud:</strong> Google Firebase servers (Cloud Firestore, Firebase Storage).</li>
-        <li><strong>Synchronization:</strong> local and cloud data are synchronized bidirectionally.</li>
-        <li><strong>Passwords:</strong> managed by Firebase Authentication, never stored in plain text.</li>
+        <li>Your data is stored locally on your device and synchronized on secure cloud servers.</li>
+        <li>Passwords are never stored in plain text.</li>
+        <li>Synchronization between your devices is bidirectional.</li>
       </ul>
 
-      <h2>5. Sign-in methods</h2>
+      <h2>5. Third-party services</h2>
+      <p>The app uses third-party services for authentication, cloud storage, subscription management, and AI suggestion generation. These services are subject to their own privacy policies:</p>
       <ul>
-        <li>Email / Password</li>
+        <li><strong>Google LLC</strong> &mdash; authentication and cloud storage</li>
+        <li><strong>RevenueCat Inc.</strong> &mdash; subscription management</li>
+      </ul>
+
+      <h2>6. Sign-in methods</h2>
+      <ul>
+        <li>Email and password</li>
         <li>Google Sign-In</li>
       </ul>
 
-      <h2>6. Third-party services</h2>
-      <table>
-        <thead>
-          <tr><th>Service</th><th>Provider</th><th>Usage</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Firebase Authentication</td><td>Google LLC</td><td>Account authentication</td></tr>
-          <tr><td>Cloud Firestore</td><td>Google LLC</td><td>Cloud database</td></tr>
-          <tr><td>Firebase Storage</td><td>Google LLC</td><td>Image storage</td></tr>
-          <tr><td>RevenueCat</td><td>RevenueCat Inc.</td><td>Premium subscription management</td></tr>
-          <tr><td>Vercel</td><td>Vercel Inc.</td><td>Intermediate API hosting</td></tr>
-          <tr><td>Groq (LLaMA)</td><td>Groq Inc.</td><td>AI suggestion generation (questions in transit, not stored)</td></tr>
-        </tbody>
-      </table>
-
       <h2>7. Your rights (GDPR)</h2>
-      <p>In accordance with the General Data Protection Regulation (GDPR), you have the following rights:</p>
+      <p>You have the following rights over your personal data:</p>
       <ul>
-        <li><strong>Access:</strong> you can view all your data directly in the app.</li>
-        <li><strong>Export:</strong> built-in JSON export feature in the app (Settings &rarr; Import / Export).</li>
-        <li><strong>Modification:</strong> you can edit your flashcards and profile at any time.</li>
-        <li><strong>Deletion:</strong> you can delete your account and all your data from the app.</li>
-        <li><strong>Portability:</strong> via the JSON export feature.</li>
+        <li><strong>Access:</strong> view your data directly in the app</li>
+        <li><strong>Export:</strong> export your flashcards in JSON format from the app</li>
+        <li><strong>Modification:</strong> edit your flashcards and profile at any time</li>
+        <li><strong>Deletion:</strong> delete your account and all your data from the app settings</li>
+        <li><strong>Portability:</strong> via the built-in export feature</li>
       </ul>
-      <p>To exercise these rights, contact us at <strong>mind.ia.app@gmail.com</strong>.</p>
+      <p>To exercise your rights: <strong>mind.ia.app@gmail.com</strong></p>
 
-      <h2>8. Contact</h2>
-      <p>For any questions about this privacy policy or your personal data:</p>
-      <p><strong>mind.ia.app@gmail.com</strong></p>
+      <h2>8. Changes</h2>
+      <p>This policy may be updated. In case of substantial changes, you will be notified via the app.</p>
     </div>
 
     <div class="footer">
